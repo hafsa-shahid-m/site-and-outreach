@@ -2,33 +2,48 @@
 :root {
   /* YOUR TURN start variables */
   /* Chapter 2.13. Give each name a value. A name with no value is "not set" on the /style page. */
-  --size--1: ;
-  --size-0: ;
-  --size-1: ;
-  --size-2: ;
-  --size-3: ;
-  --space-1: ;
-  --space-2: ;
-  --space-3: ;
-  --space-4: ;
-  --space-5: ;
-  --space-6: ;
-  --space-7: ;
-  --measure: ;
-  --leading: ;
-  --bg: ;
-  --ink: ;
-  --muted: ;
-  --accent: ;
-  --border-width: ;
-  --focus-width: ;
-  --font-body: ;
+  /* Sizes: five steps, big heading to small text */
+  --size--1: 0.8438rem;
+  --size-0: 1.125rem;
+  --size-1: 1.5rem;
+  --size-2: 2rem;
+  --size-3: 2.6667rem;
+
+  /* Space: seven steps, small to large */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 1rem;
+  --space-4: 1.5rem;
+  --space-5: 2.5rem;
+  --space-6: 4rem;
+  --space-7: 6rem;
+
+  /* Reading: line length and line height */
+  --measure: 66ch;
+  --leading: 1.5;
+
+  /* Colour: palette A, Green paper (you may change these four in part 2) */
+  --bg: #eef2ec;
+  --ink: #111c15;
+  --muted: #46564c;
+  --accent: #17604a;
+
+  /* Lines: thin borders, a thicker focus ring */
+  --border-width: 1px;
+  --focus-width: 3px;
+
+  /* Typeface: you set this in part 3 */
+  --font-body: var(--font-literata), Georgia, serif;
   /* YOUR TURN end variables */
 }
 
 /* YOUR TURN start variables-phone */
 /* Chapter 2.13. One phone block: move each large role down one step. No new size. */
 @media (max-width: 40rem) {
-  :root { }
+:root {
+  --size-3: 2rem;
+  --size-2: 1.5rem;
+  --size-1: 1.125rem;
+}
 }
 /* YOUR TURN end variables-phone */
