@@ -1,5 +1,16 @@
 /* YOUR TURN start home-styles */
 /* Chapter 3.4. Start with * { margin: 0; padding: 0; } and give every gap back from a variable. */
+body {
+  font-family: var(--font-body);
+  font-size: var(--size-0);
+  line-height: var(--leading);
+  background: var(--bg);
+  color: var(--ink);
+}
+h1 { font-size: var(--size-3); color: var(--accent); }
+h2 { font-size: var(--size-2); }
+h3 { font-size: var(--size-1); }
+code { font-family: ui-monospace, monospace; font-size: inherit; }
 /* YOUR TURN end home-styles */
 
 /* YOUR TURN start about-styles */

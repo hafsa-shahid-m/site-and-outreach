@@ -8,151 +8,139 @@
     "/": {
       "375": {
         "sizes": [
-          16,
+          18,
           24,
           32
         ],
         "ratio": {
-          "best": 1.414,
-          "largest_gap": 0.086,
-          "ratios": [
-            1.5,
-            1.333
-          ]
-        },
-        "measure_ch": {
-          "min": 44.87,
-          "max": 44.87
-        },
-        "spacing_share": 0.75,
-        "contrast_failures": []
-      },
-      "1280": {
-        "sizes": [
-          16,
-          24,
-          32
-        ],
-        "ratio": {
-          "best": 1.414,
-          "largest_gap": 0.086,
-          "ratios": [
-            1.5,
-            1.333
-          ]
-        },
-        "measure_ch": {
-          "min": 158,
-          "max": 158
-        },
-        "spacing_share": 0.75,
-        "contrast_failures": []
-      },
-      "accessibility": 90
-    },
-    "/blog": {
-      "375": {
-        "sizes": [
-          16,
-          32
-        ],
-        "ratio": {
-          "best": 2,
+          "best": 1.333,
           "largest_gap": 0,
           "ratios": [
-            2
-          ]
-        },
-        "measure_ch": {
-          "min": 44.87,
-          "max": 44.87
-        },
-        "spacing_share": 0.667,
-        "contrast_failures": []
-      },
-      "1280": {
-        "sizes": [
-          16,
-          32
-        ],
-        "ratio": {
-          "best": 2,
-          "largest_gap": 0,
-          "ratios": [
-            2
-          ]
-        },
-        "measure_ch": {
-          "min": 158,
-          "max": 158
-        },
-        "spacing_share": 0.667,
-        "contrast_failures": []
-      },
-      "accessibility": 95
-    },
-    "/style": {
-      "375": {
-        "sizes": [
-          13,
-          13.5,
-          16,
-          18,
-          18.72,
-          24,
-          32
-        ],
-        "ratio": {
-          "best": 1.162,
-          "largest_gap": 0.171,
-          "ratios": [
-            1.038,
-            1.185,
-            1.125,
-            1.04,
-            1.282,
-            1.333
-          ]
-        },
-        "measure_ch": {
-          "min": 44.87,
-          "max": 44.87
-        },
-        "spacing_share": 0.655,
-        "contrast_failures": []
-      },
-      "1280": {
-        "sizes": [
-          13,
-          13.5,
-          16,
-          18,
-          18.72,
-          24,
-          32,
-          42.67
-        ],
-        "ratio": {
-          "best": 1.185,
-          "largest_gap": 0.148,
-          "ratios": [
-            1.038,
-            1.185,
-            1.125,
-            1.04,
-            1.282,
             1.333,
             1.333
           ]
         },
         "measure_ch": {
-          "min": 158,
-          "max": 158
+          "min": 31.6,
+          "max": 31.6
         },
-        "spacing_share": 0.655,
+        "spacing_share": 0.75,
+        "contrast_failures": []
+      },
+      "1280": {
+        "sizes": [
+          18,
+          32,
+          42.67
+        ],
+        "ratio": {
+          "best": 1.54,
+          "largest_gap": 0.238,
+          "ratios": [
+            1.778,
+            1.333
+          ]
+        },
+        "measure_ch": {
+          "min": 111.27,
+          "max": 111.27
+        },
+        "spacing_share": 0.75,
         "contrast_failures": []
       },
       "accessibility": 95
+    },
+    "/blog": {
+      "375": {
+        "sizes": [
+          18,
+          32
+        ],
+        "ratio": {
+          "best": 1.778,
+          "largest_gap": 0,
+          "ratios": [
+            1.778
+          ]
+        },
+        "measure_ch": {
+          "min": 31.6,
+          "max": 31.6
+        },
+        "spacing_share": 0.667,
+        "contrast_failures": []
+      },
+      "1280": {
+        "sizes": [
+          18,
+          42.67
+        ],
+        "ratio": {
+          "best": 2.371,
+          "largest_gap": 0,
+          "ratios": [
+            2.371
+          ]
+        },
+        "measure_ch": {
+          "min": 111.27,
+          "max": 111.27
+        },
+        "spacing_share": 0.667,
+        "contrast_failures": []
+      },
+      "accessibility": 100
+    },
+    "/style": {
+      "375": {
+        "sizes": [
+          13.5,
+          18,
+          24,
+          32
+        ],
+        "ratio": {
+          "best": 1.333,
+          "largest_gap": 0,
+          "ratios": [
+            1.333,
+            1.333,
+            1.333
+          ]
+        },
+        "measure_ch": {
+          "min": 31.6,
+          "max": 31.6
+        },
+        "spacing_share": 0.793,
+        "contrast_failures": []
+      },
+      "1280": {
+        "sizes": [
+          13.5,
+          18,
+          24,
+          32,
+          42.67
+        ],
+        "ratio": {
+          "best": 1.333,
+          "largest_gap": 0,
+          "ratios": [
+            1.333,
+            1.333,
+            1.333,
+            1.333
+          ]
+        },
+        "measure_ch": {
+          "min": 111.27,
+          "max": 111.27
+        },
+        "spacing_share": 0.793,
+        "contrast_failures": []
+      },
+      "accessibility": 100
     }
   },
   "skipped": [
@@ -165,5 +153,5 @@
       "reason": "no article yet"
     }
   ],
-  "accessibility": 90
+  "accessibility": 95
 }
