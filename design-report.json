@@ -31,21 +31,21 @@
         "sizes": [
           18,
           32,
-          48
+          42.67
         ],
         "ratio": {
-          "best": 1.633,
-          "largest_gap": 0.145,
+          "best": 1.54,
+          "largest_gap": 0.238,
           "ratios": [
             1.778,
-            1.5
+            1.333
           ]
         },
         "measure_ch": {
           "min": 111.27,
           "max": 111.27
         },
-        "spacing_share": 0.875,
+        "spacing_share": 0.75,
         "contrast_failures": []
       },
       "accessibility": 95
@@ -73,20 +73,20 @@
       "1280": {
         "sizes": [
           18,
-          48
+          42.67
         ],
         "ratio": {
-          "best": 2.667,
+          "best": 2.371,
           "largest_gap": 0,
           "ratios": [
-            2.667
+            2.371
           ]
         },
         "measure_ch": {
           "min": 111.27,
           "max": 111.27
         },
-        "spacing_share": 1,
+        "spacing_share": 0.667,
         "contrast_failures": []
       },
       "accessibility": 100
@@ -121,23 +121,23 @@
           18,
           24,
           32,
-          48
+          42.67
         ],
         "ratio": {
-          "best": 1.373,
-          "largest_gap": 0.127,
+          "best": 1.333,
+          "largest_gap": 0,
           "ratios": [
             1.333,
             1.333,
             1.333,
-            1.5
+            1.333
           ]
         },
         "measure_ch": {
           "min": 111.27,
           "max": 111.27
         },
-        "spacing_share": 0.828,
+        "spacing_share": 0.793,
         "contrast_failures": []
       },
       "accessibility": 100
