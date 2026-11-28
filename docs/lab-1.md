@@ -9,6 +9,14 @@
 5. `grep -inE "todo|lorem|project 1|project 2|passionate|welcome to" content/site.md` prints nothing.
 6. You can point at the line that proves each of the five above.
 
+## Three questions
+
+First heading: Home
+
+1. Does it carry information the visitor needs? Yes, it says who I am, what I build and what role I want.
+2. Can I say who it is for and why I chose it? Yes, it is for someone hiring a junior full-stack developer, because they first ask who I am and what I want.
+3. Does it come from my own content? Yes, it is the Home section of content/site.md, and it names SaveBite, which my team built.
+
 ## Article outline (chapter 3.10)
 
 - Title: a problem you had
