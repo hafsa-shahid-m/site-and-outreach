@@ -8,7 +8,10 @@ import { siteUrl } from "../lib/site-url";
 
 // YOUR TURN start font
 // Chapter 2.13. Import one family from next/font/google in two weights, here, and use it below.
-const font = { variable: "" };
+import { Inter } from "next/font/google";
+
+// One typeface, two weights. next/font downloads it at build time and serves it from this site.
+const font = Inter({ subsets: ["latin"], weight: ["400", "700"], variable: "--font-inter", display: "swap" });
 // YOUR TURN end font
 
 // YOUR TURN start site-metadata
