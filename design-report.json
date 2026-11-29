@@ -21,34 +21,36 @@
           ]
         },
         "measure_ch": {
-          "min": 31.6,
-          "max": 31.6
+          "min": 30.19,
+          "max": 30.19
         },
-        "spacing_share": 0.75,
+        "spacing_share": 1,
         "contrast_failures": []
       },
       "1280": {
         "sizes": [
           18,
+          24,
           32,
           42.67
         ],
         "ratio": {
-          "best": 1.54,
-          "largest_gap": 0.238,
+          "best": 1.333,
+          "largest_gap": 0,
           "ratios": [
-            1.778,
+            1.333,
+            1.333,
             1.333
           ]
         },
         "measure_ch": {
-          "min": 111.27,
-          "max": 111.27
+          "min": 65.93,
+          "max": 65.93
         },
-        "spacing_share": 0.75,
+        "spacing_share": 1,
         "contrast_failures": []
       },
-      "accessibility": 95
+      "accessibility": 96
     },
     "/blog": {
       "375": {
@@ -64,10 +66,10 @@
           ]
         },
         "measure_ch": {
-          "min": 31.6,
-          "max": 31.6
+          "min": 30.19,
+          "max": 30.19
         },
-        "spacing_share": 0.667,
+        "spacing_share": 1,
         "contrast_failures": []
       },
       "1280": {
@@ -83,10 +85,10 @@
           ]
         },
         "measure_ch": {
-          "min": 111.27,
-          "max": 111.27
+          "min": 65.93,
+          "max": 65.93
         },
-        "spacing_share": 0.667,
+        "spacing_share": 1,
         "contrast_failures": []
       },
       "accessibility": 100
@@ -109,10 +111,10 @@
           ]
         },
         "measure_ch": {
-          "min": 31.6,
-          "max": 31.6
+          "min": 30.19,
+          "max": 30.19
         },
-        "spacing_share": 0.793,
+        "spacing_share": 1,
         "contrast_failures": []
       },
       "1280": {
@@ -134,10 +136,10 @@
           ]
         },
         "measure_ch": {
-          "min": 111.27,
-          "max": 111.27
+          "min": 65.93,
+          "max": 65.93
         },
-        "spacing_share": 0.793,
+        "spacing_share": 1,
         "contrast_failures": []
       },
       "accessibility": 100
@@ -153,5 +155,5 @@
       "reason": "no article yet"
     }
   ],
-  "accessibility": 95
+  "accessibility": 96
 }
