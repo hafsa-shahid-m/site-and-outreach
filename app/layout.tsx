@@ -26,7 +26,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <header>
           <Link href="/" className="site-name">
             {/* YOUR TURN start site-name */}
-            Your name
+            Hafsa Shahid
             {/* YOUR TURN end site-name */}
           </Link>
           <nav aria-label="Main">
