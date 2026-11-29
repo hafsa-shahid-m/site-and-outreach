@@ -33,6 +33,10 @@ First card: SaveBite
 
 What I rewrote: the SaveBite draft had a longer why and a result about bread and eggs that were not in content/site.md. I replaced them with the why and result from content/site.md, through projects.ts. I removed nothing for question 1, because each line tells the visitor something they need.
 
+## Build the home page (chapter 3.4)
+
+Question 3 made me rewrite the SaveBite card. My draft had a longer why and a result about bread and eggs that were not in content/site.md, so I replaced them with the why and result from content/site.md, through projects.ts. I removed nothing for question 1, because each line in the hero and the first card tells the visitor something they need.
+
 ## Article outline (chapter 3.10)
 
 - Title: a problem you had
