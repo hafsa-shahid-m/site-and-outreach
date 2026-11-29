@@ -1,5 +1,13 @@
 /* YOUR TURN start home-styles */
 /* Chapter 3.4. Start with * { margin: 0; padding: 0; } and give every gap back from a variable. */
+* { margin: 0; padding: 0; }
+
+img { max-width: 100%; height: auto; }
+
+a:focus-visible {
+  outline: var(--focus-width) solid var(--accent);
+}
+
 body {
   font-family: var(--font-body);
   font-size: var(--size-0);
@@ -7,10 +15,55 @@ body {
   background: var(--bg);
   color: var(--ink);
 }
+
 h1 { font-size: var(--size-3); color: var(--accent); }
 h2 { font-size: var(--size-2); }
 h3 { font-size: var(--size-1); }
-code { font-family: ui-monospace, monospace; font-size: inherit; }
+code { font-family: ui-monospace, monospace; font-size: inherit; overflow-wrap: anywhere; }
+a { color: var(--ink); }
+
+/* Page: one centred column */
+header, main, footer {
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: var(--space-4) var(--space-3);
+}
+
+header, nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+header { justify-content: space-between; }
+.site-name { font-weight: 700; }
+footer { color: var(--muted); }
+
+/* Hero: the lead sits close to the heading, the projects sit further away */
+h1 { line-height: 1.2; margin-bottom: var(--space-3); }
+h2 { margin-top: var(--space-6); margin-bottom: var(--space-4); }
+h3 { margin-bottom: var(--space-3); }
+
+/* Cards: a small gap inside a project, a large gap between projects */
+ul { list-style: none; }
+li p { margin-bottom: var(--space-3); }
+li + li { margin-top: var(--space-6); }
+li {
+  padding-top: var(--space-4);
+  border-top: var(--border-width) solid var(--muted);
+}
+
+/* Style page: make each gap and colour visible */
+.space-row, .swatch-row { margin-bottom: var(--space-3); }
+.space-bar { height: var(--space-3); background: var(--muted); }
+.swatch {
+  width: var(--space-6);
+  height: var(--space-6);
+  border: var(--border-width) solid var(--muted);
+}
+.card { margin-bottom: var(--space-5); }
+.card p { margin-bottom: var(--space-2); }
+.label { font-weight: 700; }
 /* YOUR TURN end home-styles */
 
 /* YOUR TURN start about-styles */
