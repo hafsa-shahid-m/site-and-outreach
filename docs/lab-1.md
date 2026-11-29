@@ -17,6 +17,22 @@ First heading: Home
 2. Can I say who it is for and why I chose it? Yes, it is for someone hiring a junior full-stack developer, because they first ask who I am and what I want.
 3. Does it come from my own content? Yes, it is the Home section of content/site.md, and it names SaveBite, which my team built.
 
+## Three questions (home)
+
+Hero
+
+1. Does it carry information the visitor needs? Yes, it says who I am, what I build, what role I want and how to email me.
+2. Can I say who it is for and why I chose it? Yes, it is for someone hiring a junior full-stack developer, because they first ask who I am and what I want.
+3. Does it come from my own content? Yes, both sentences are the Home section of content/site.md.
+
+First card: SaveBite
+
+1. Does it carry information the visitor needs? Yes, it says what we built, why, and what happened when a friend used it.
+2. Can I say who it is for and why I chose it? Yes, it is for the same person hiring, and SaveBite goes first because it is my latest project.
+3. Does it come from my own content? The draft on my page did not match content/site.md, so I rewrote it.
+
+What I rewrote: the SaveBite draft had a longer why and a result about bread and eggs that were not in content/site.md. I replaced them with the why and result from content/site.md, through projects.ts. I removed nothing for question 1, because each line tells the visitor something they need.
+
 ## Article outline (chapter 3.10)
 
 - Title: a problem you had

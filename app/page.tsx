@@ -17,11 +17,18 @@ export default function Home() {
       </p>
       {/* YOUR TURN end home-hero */}
       {/* YOUR TURN start project-cards */}
-      <h2>SaveBite</h2>
-      <p>My team of three built a Flutter app that tracks the food in your fridge, reminds you before it expires, and suggests recipes from what you already have.</p>
-      <p>When families buy groceries in bulk and life gets busy, we forget what we already bought. We only find those items when cleaning the fridge or when it is almost empty, and by then they have often gone bad.</p>
-      <p>A friend tested it on her own fridge, and SaveBite reminded her about bread and eggs she had forgotten were sitting there.</p>
-      <p><a href="https://www.figma.com/proto/E1D23xc6P5X4TbzC1G8ie2/SaveBite?node-id=0-1">Figma prototype</a>. The code is in a private team repo.</p>
+      <h2>Projects</h2>
+      <ul>
+        {projects.map((p) => (
+          <li key={p.title}>
+            <h3>{p.title}</h3>
+            <p>{p.what}</p>
+            <p>{p.why}</p>
+            <p>{p.result}</p>
+            {p.link ? <a href={p.link}>Open {p.title} prototype</a> : <p>{p.noLinkReason}</p>}
+          </li>
+        ))}
+      </ul>
       {/* YOUR TURN end project-cards */}
     </main>
   );
